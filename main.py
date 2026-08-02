@@ -15,3 +15,4 @@ model = "llama-3.3-70b-versatile"
 
 path = input('Enter your file path: ').strip().strip("'\"")
 data = extracter(path)
+print(data)
