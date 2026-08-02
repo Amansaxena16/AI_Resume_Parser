@@ -8,7 +8,7 @@ def extractPdfData(path):
     # Load your PDF file
     reader = PdfReader(path)
     data = ""
-    # Loop through pages and extract text
+
     for page in reader.pages:
         data += page.extract_text()
         
@@ -18,7 +18,7 @@ def extractWordData(path):
     # Load the Word document
     doc = Document(path) 
     data = ""
-    # Loop through and print all paragraphs
+
     for paragraph in doc.paragraphs:
         if paragraph.text.strip():
             data += paragraph.text + "\n"
@@ -39,7 +39,6 @@ def findFileType(path):
     
 def extracter(path):
     
-    path = input('Enter your file path: ').strip().strip("'\"")
     if not path or path ==  "":
         raise ValueError("Could not find / get file path")
     
